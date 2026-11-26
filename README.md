@@ -1,1 +1,1 @@
-# mi-proyecto-ci.
+# mi-proyecto-ci
